@@ -1,127 +1,136 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:BD93F9,50:FF79C6,100:FFB8D9&height=200&section=header&text=RITESH&fontSize=64&fontColor=E6EDF3&fontAlignY=36&animation=twinkling&desc=welcome%20to%20my%20little%20corner%20of%20the%20internet&descSize=18&descAlignY=62&descColor=FFFFFF)
+<table>
+<tr>
+<td valign="middle" width="72%">
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF79C6&center=true&vCenter=true&width=620&lines=B.Tech+CSE+(AI+%26+ML);Python+%C2%B7+SQL+%C2%B7+Web+Dev;Building+practical+tools;Learning+by+building)](https://github.com/Ritesh-Sabharwal)
+# Ritesh Sabharwal
 
+### CSE (AI & ML) · Developer · Curious Mind
 
-✦ ━━━━━━━━━ 🌸 ━━━━━━━━━ ✦
+Building things. Understanding systems. Learning by doing.
+
+**CDLU, Sirsa** · B.Tech CSE (AI & ML) · `2026–2030`
+
+<br>
+
+<a href="https://www.linkedin.com/in/ritesh-sabharwal-6472142a2">LinkedIn ↗</a>
+&nbsp;·&nbsp;
+<a href="https://riteshsab.substack.com/">Writing ↗</a>
+&nbsp;·&nbsp;
+<a href="mailto:riteshsabharwal8@gmail.com">Contact ↗</a>
+&nbsp;·&nbsp;
+<a href="./resumeritesh.pdf">Resume ↗</a>
+
+</td>
+<td align="center" valign="middle" width="28%">
+
+<img src="https://github.com/Ritesh-Sabharwal.png" width="145" alt="Ritesh Sabharwal" />
+
+</td>
+</tr>
+</table>
 
 </div>
-
-<pre>
-┌──────────────────────────────────────────────────────────┐
-│  ritesh@cdlu:~$ whoami                                   │
-│  B.Tech CSE (AI & ML) · Python · SQL · Web Dev           │
-│  Building practical tools & learning by building.        │
-└──────────────────────────────────────────────────────────┘
-</pre>
-
-<div align="center">
-
-[![Resume](https://img.shields.io/badge/VIEW_RESUME-PDF-FF79C6?style=for-the-badge&logo=readthedocs&logoColor=0D1117&labelColor=161B22)](./resumeritesh.pdf)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161B22)](https://www.linkedin.com/in/ritesh-sabharwal-6472142a2)
-[![Substack](https://img.shields.io/badge/SUBSTACK-WRITING-FF6719?style=for-the-badge&logo=substack&logoColor=white&labelColor=161B22)](https://riteshsab.substack.com/)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-8BE9FD?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22)](mailto:riteshsabharwal8@gmail.com)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FF79C6,100:0D1117&height=2" width="100%" alt="">
-
-</div>
-
-```console
-ritesh@cdlu:~$ cat status.log
-[ ok ] student   -> CDLU, Sirsa (2026 – 2030)
-[ ok ] focus     -> Python · MySQL · web fundamentals
-[ ok ] clubs     -> Techno Club · NSS
-[ .. ] learning  -> in progress, always
-ritesh@cdlu:~$ _   (๑˃ᴗ˂)ﻭ
-```
 
 ---
 
-### 🌸 `// about` · 自己紹介
-- 🎓 1st-year **B.Tech CSE (AI & ML)** student at **CDLU, Sirsa** (`2026 – 2030`)
-- 💻 Focused on **Python**, **MySQL / DBMS**, and core web fundamentals
-- 🛠️ Executive Member at **Techno Club (CDLU)** & volunteer with **NSS**
-- ✍️ Writing reflections & tech notes on [Substack](https://riteshsab.substack.com/)
+## About
 
-### ✨ `// tech stack` · 技術スタック
+I'm Ritesh, an undergraduate Computer Science student specializing in AI & ML at Chaudhary Devi Lal University. I like knowing *why* something works, not just how to make it work.
 
-**Core**  
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FF79C6)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=FF79C6)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=FF79C6)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&color=161B22)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=FF79C6)
+Currently exploring programming, databases, web development and the foundations of AI.
 
-**Tools & Libraries**  
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-161B22?style=flat-square&logo=python&logoColor=E6EDF3)
-
-**Hackathon Exposure (AI-Assisted)**  
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=8B949E)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=8B949E)
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=8B949E)
+Outside development, I'm an Executive Member of the Techno Club, an NSS volunteer, and I write about ambition, human behaviour, procrastination and everyday thoughts on **[Between Thoughts](https://riteshsab.substack.com/)**.
 
 ---
 
-### 🌙 `// featured build` · 作品
-| Project | Stack | Summary |
-| :--- | :--- | :--- |
-| **[PsyTrack](https://github.com/Ritesh-Sabharwal/psytrack)** | `Python` · `MySQL` · `Matplotlib` | Menu-driven CLI system for logging student sleep & stress data, running SQL aggregations, and plotting well-being charts. |
+## Tech Stack
 
-### ⚔️ `// hackathon builds` · ハッカソン _(AI-assisted)_
-| Project | Event | Summary |
-| :--- | :--- | :--- |
-| **[Ashray](https://ashray-ritesh.web.app/)** | `AI VidyaSetu 1.0` | Mental-health companion web app: AI companion, daily journaling, letters to the future, and a resources section. |
-| **[Warehouse Robot Coordination](https://github.com/Ritesh-Sabharwal/warehouse-robot-coordination)** | `NexHack 2.0` · `React` · `TypeScript` · `Python` · `FastAPI` | Multi-robot warehouse simulation with path planning, grid obstacles and pickup/drop-off tasks. |
+**Languages & Web**
 
-<details>
-<summary><b><code>// how PsyTrack works</code></b> (click to expand)</summary>
+<p><img src="https://img.shields.io/badge/Python-101820?style=flat-square&logo=python&logoColor=42D9FF" alt="Python" /> <img src="https://img.shields.io/badge/MySQL-101820?style=flat-square&logo=mysql&logoColor=42D9FF" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML5-101820?style=flat-square&logo=html5&logoColor=42D9FF" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-101820?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDJEOUZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTggNGMtMiAwLTMgMS0zIDN2MmMwIDEtMSAzLTIgMyAxIDAgMiAyIDIgM3YyYzAgMiAxIDMgMyAzTTE2IDRjMiAwIDMgMSAzIDN2MmMwIDEgMSAzIDIgMy0xIDAtMiAyLTIgM3YyYzAgMi0xIDMtMyAzIi8%2BPC9zdmc%2B&logoColor=42D9FF" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-101820?style=flat-square&logo=javascript&logoColor=42D9FF" alt="JavaScript" /></p>
 
-```mermaid
-flowchart LR
-    A[CLI menu] --> B[Python logic<br/>+ input validation]
-    B --> C[(MySQL)]
-    C --> D[SQL aggregations]
-    D --> E[Matplotlib charts]
-```
+**Development Environment**
 
-</details>
+<p><img src="https://img.shields.io/badge/Git-101820?style=flat-square&logo=git&logoColor=42D9FF" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-101820?style=flat-square&logo=github&logoColor=42D9FF" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-101820?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDJEOUZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTggNmwtNiA2IDYgNk0xNiA2bDYgNi02IDZNMTQgNGwtNCAxNiIvPjwvc3ZnPg%3D%3D&logoColor=42D9FF" alt="VS Code" /> <img src="https://img.shields.io/badge/Matplotlib-101820?style=flat-square&logo=python&logoColor=42D9FF" alt="Matplotlib" /></p>
+
+**Hackathon Technologies** · _AI-assisted prototypes_
+
+<p><img src="https://img.shields.io/badge/React-101820?style=flat-square&logo=react&logoColor=42D9FF" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-101820?style=flat-square&logo=typescript&logoColor=42D9FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/FastAPI-101820?style=flat-square&logo=fastapi&logoColor=42D9FF" alt="FastAPI" /> <img src="https://img.shields.io/badge/Firebase-101820?style=flat-square&logo=firebase&logoColor=42D9FF" alt="Firebase" /></p>
+
+---
+
+## Selected Work
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+### PsyTrack
+
+<sub>INDEPENDENT PROJECT</sub>
+
+A Python CLI application for logging student sleep and stress data. It stores entries in MySQL, runs SQL aggregations, and generates charts to show patterns such as sleep versus stress.
+
+**Built with** `Python` `MySQL` `Matplotlib`
+
+<a href="https://github.com/Ritesh-Sabharwal/psytrack">View project ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Warehouse Robot Coordination
+
+<sub>NEXHACK 2.0 · AI-ASSISTED PROTOTYPE</sub>
+
+A multi-robot warehouse simulation with grid pathfinding, obstacles and pickup/drop-off task coordination. I contributed to the React/TypeScript interface.
+
+**Built with** `React` `TypeScript` `Python` `FastAPI`
+
+<a href="https://github.com/Ritesh-Sabharwal/warehouse-robot-coordination">View project ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### Ashray
+
+<sub>AI VIDYASETU 1.0 · AI-ASSISTED PROTOTYPE</sub>
+
+A mental wellness companion web app with an AI companion, daily journaling, letters to the future and a resources section.
+
+**Built with** `HTML` `CSS` `JavaScript` `Firebase`
+
+<a href="https://ashray-ritesh.web.app/">Live demo ↗</a> · <a href="https://github.com/Ritesh-Sabharwal/ashray">Source ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Beyond the Terminal
+
+**Between Thoughts** is my personal writing space about ambition, procrastination, people, the internet and the little things we often overlook.
+
+<a href="https://riteshsab.substack.com/">Read Between Thoughts ↗</a>
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FF79C6,100:0D1117&height=2" width="100%" alt="">
+<sub>Still learning. Still building. Always questioning.</sub>
 
-`git push origin main` · _keep learning, keep building_ ✧
+<br><br>
 
-</div>
-
-<!--
-**Ritesh-Sabharwal/ritesh-sabharwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<div align="center">
-
-![views](https://komarev.com/ghpvc/?username=Ritesh-Sabharwal&label=PROFILE+VIEWS&color=FF79C6&style=for-the-badge&labelColor=161B22)
+<a href="https://github.com/Ritesh-Sabharwal">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ritesh-sabharwal-6472142a2">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://riteshsab.substack.com/">Substack</a>
+&nbsp;·&nbsp;
+<a href="mailto:riteshsabharwal8@gmail.com">Email</a>
 
 </div>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FFB8D9,50:FF79C6,100:BD93F9&height=110&section=footer)

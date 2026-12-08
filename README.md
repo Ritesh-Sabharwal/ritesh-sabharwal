@@ -1,137 +1,71 @@
 <div align="center">
 
-<!-- ANIME OPENING HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:B91C1C,55:FF2A54,80:4F46E5,100:0D1117&height=230&section=header&text=RITESH%20SABHARWAL&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=%E3%80%8C%20B.Tech%20CSE%20(AI%20%26%20ML)%20%E2%80%A2%20SYSTEMS%2C%20CODE%20%26%20FIRST%20PRINCIPLES%20%E3%80%8D&descSize=15&descAlignY=60&animation=twinkling" width="100%" alt="Ritesh Sabharwal Anime Banner" />
+<img src="./assets/banner.gif" width="100%" alt="Ritesh Sabharwal" />
 
-<!-- ANIMATED SYSTEM DIALOGUE -->
+<h1>Ritesh Sabharwal</h1>
 
+<p>
+  <a href="https://github.com/Ritesh-Sabharwal">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=DC2626&center=true&vCenter=true&width=640&height=36&lines=B.Tech+CSE+%28AI+%26+ML%29+%C2%B7+CDLU%2C+Sirsa;Python+%C2%B7+MySQL+%C2%B7+Web+Fundamentals;Building+things+I+actually+understand" alt="Typing SVG" />
+  </a>
+</p>
 
-<!-- ACTION PORTALS -->
-Resume
+<p>
+  <a href="./resumeritesh.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-DC2626?style=flat-square&logo=readthedocs&logoColor=FFFFFF&labelColor=0D1117" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/ritesh-sabharwal-6472142a2"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=flat-square&logo=linkedin&logoColor=DC2626&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://riteshsab.substack.com/"><img src="https://img.shields.io/badge/SUBSTACK-BETWEEN_THOUGHTS-161B22?style=flat-square&logo=substack&logoColor=DC2626&labelColor=0D1117" alt="Substack" /></a>
+  <a href="mailto:riteshsabharwal8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-161B22?style=flat-square&logo=gmail&logoColor=DC2626&labelColor=0D1117" alt="Email" /></a>
+</p>
 
-
-
-
-
-
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:FF2A54,60:4F46E5,100:0D1117&height=3" width="100%" alt="" />
-
-<!-- SECTION 01: PLAYER STATUS WINDOW -->
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:DC2626,100:0D1117&height=1" width="100%" alt="" />
 
 </div>
 
-<pre>
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  [ ! ] SYSTEM NOTIFICATION  //  PLAYER PROFILE        [ ACTIVE ● ] ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-┃                                                                    ┃
-┃   NAME      ::  Ritesh Sabharwal                                   ┃
-┃   CLASS     ::  B.Tech CSE (AI &amp; ML) · 2026–2030                   ┃
-┃   BASE      ::  CDLU, Sirsa                                        ┃
-┃   GUILDS    ::  Techno Club (Exec) · NSS                           ┃
-┃   LOADOUT   ::  Python · MySQL · Web Fundamentals                  ┃
-┃   GRIMOIRE  ::  Between Thoughts (Substack)                        ┃
-┃   ARC       ::  Learning systems, not shortcuts                    ┃
-┃                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-</pre>
+<br>
 
-<div align="center">
+### About
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:4F46E5,60:FF2A54,100:0D1117&height=3" width="100%" alt="" />
+B.Tech CSE (AI &amp; ML) undergraduate at **CDLU, Sirsa** (`2026–2030`) · Executive at **Techno Club** · **NSS** · Writing *[Between Thoughts](https://riteshsab.substack.com/)* on Substack.
 
-<!-- SECTION 02: SKILL TREE -->
+Focused on **Python**, **MySQL**, and **Web Fundamentals** — learning systems from first principles, not shortcuts.
 
+<br>
 
-<sub><b>⚔️ ACTIVE SKILLS — CORE</b></sub>
+### Selected Work
 
+| Project | Stack | Overview |
+| :--- | :--- | :--- |
+| **[PsyTrack](https://github.com/Ritesh-Sabharwal/psytrack)** | `Python` · `MySQL` · `Matplotlib` | Independently built CLI system for logging student sleep &amp; stress data, running SQL aggregations, and plotting analytical charts. |
 
+<details>
+<summary><code>Hackathon Prototypes</code> &nbsp;<em>(AI-assisted builds)</em></summary>
+<br>
 
-
-
-
-
-
-
-<sub><b>🛠️ EQUIPMENT — TOOLS & DATA</b></sub>
-
-
-
-
-
-
-
-
-
-<sub><b>🔥 LIMIT BREAKS — HACKATHONS</b> <em>(AI-assisted)</em></sub>
-
-
-
-
-
-
-
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:FF2A54,60:4F46E5,100:0D1117&height=3" width="100%" alt="" />
-
-<!-- SECTION 03: QUEST LOG -->
-
-
-<table>
-<tr>
-<td width="100%" valign="top">
-<h3>⚔️ <a href="https://github.com/Ritesh-Sabharwal/psytrack">PsyTrack</a> &nbsp; <img src="https://img.shields.io/badge/SOLO_CLEAR-FF2A54?style=flat-square&labelColor=0D1117" alt="Solo Clear" /></h3>
-<p>Independently built CLI system for logging student sleep &amp; stress data, running SQL aggregations, and plotting analytical charts.</p>
-<p>
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=FF2A54" alt="Python" />
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=FF2A54" alt="MySQL" />
-<img src="https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=python&logoColor=FF2A54" alt="Matplotlib" />
-&nbsp;
-<a href="https://github.com/Ritesh-Sabharwal/psytrack"><img src="https://img.shields.io/badge/INSPECT_QUEST-%E2%86%92-FF2A54?style=flat-square&labelColor=161B22" alt="Inspect Quest" /></a>
-</p>
-</td>
-</tr>
-</table>
-
-<details open>
-<summary><code>▶ OPEN RAID LOGS :: hackathon_prototypes.log</code> &nbsp;<em>(AI-assisted hackathon arcs)</em></summary>
-
-
-
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4>🤖 <a href="https://github.com/Ritesh-Sabharwal/warehouse-robot-coordination">warehouse-robot-coordination</a></h4>
-<p><img src="https://img.shields.io/badge/ARC-NEXHACK_2.0-4F46E5?style=flat-square&labelColor=0D1117" alt="NexHack 2.0" /></p>
-<p>Multi-robot grid pathing &amp; task simulation prototype.</p>
-<p>
-<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=818CF8" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=818CF8" alt="TypeScript" />
-<img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=818CF8" alt="FastAPI" />
-</p>
-</td>
-<td width="50%" valign="top">
-<h4>🌿 <a href="https://github.com/Ritesh-Sabharwal/ashray">ashray</a></h4>
-<p><img src="https://img.shields.io/badge/ARC-AI_VIDYASETU_1.0-00E5FF?style=flat-square&labelColor=0D1117" alt="AI VidyaSetu 1.0" /></p>
-<p>Mental wellness companion &amp; journaling web prototype.</p>
-<p>
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=00E5FF" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=00E5FF" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00E5FF" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=00E5FF" alt="Firebase" />
-</p>
-</td>
-</tr>
-</table>
+| Event | Prototype | Stack |
+| :--- | :--- | :--- |
+| **NexHack 2.0** | **[warehouse-robot-coordination](https://github.com/Ritesh-Sabharwal/warehouse-robot-coordination)** — Multi-robot grid pathing &amp; task simulation | `React` · `TypeScript` · `FastAPI` |
+| **AI VidyaSetu 1.0** | **[ashray](https://github.com/Ritesh-Sabharwal/ashray)** — Mental wellness companion &amp; journaling web prototype | `HTML` · `CSS` · `JS` · `Firebase` |
 
 </details>
 
-<!-- ANIME CLIFFHANGER FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:4F46E5,55:FF2A54,80:B91C1C,100:0D1117&height=135&section=footer&text=TO%20BE%20CONTINUED...&fontSize=24&fontColor=FFFFFF&fontAlignY=72&animation=twinkling" width="100%" alt="To Be Continued" />
+<br>
+
+### Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Core** | `Python` · `MySQL` · `HTML5` · `CSS3` · `JavaScript` |
+| **Tools** | `Git` · `GitHub` · `VS Code` · `Matplotlib` |
+| **Hackathons** *(AI-assisted)* | `React` · `TypeScript` · `FastAPI` · `Firebase` |
+
+<br>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:DC2626,100:0D1117&height=1" width="100%" alt="" />
+
+<br>
+
+<sub><b>Ritesh Sabharwal</b> · <em>built from first principles</em></sub>
 
 </div>

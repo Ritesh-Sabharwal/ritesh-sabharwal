@@ -14,7 +14,7 @@ Building things. Understanding systems. Learning by doing.
 
 <br>
 
-<a href="https://www.linkedin.com/in/ritesh-sabharwal-6472142a2">LinkedIn ↗</a>
+<a href="https://www.linkedin.com/in/ritesh-6472142a2">LinkedIn ↗</a>
 &nbsp;·&nbsp;
 <a href="https://riteshsab.substack.com/">Writing ↗</a>
 &nbsp;·&nbsp;
@@ -120,7 +120,7 @@ A mental wellness companion web app with an AI companion, daily journaling, lett
 
 <a href="https://github.com/Ritesh-Sabharwal">GitHub</a>
 &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/ritesh-sabharwal-6472142a2">LinkedIn</a>
+<a href="https://www.linkedin.com/in/ritesh-6472142a2">LinkedIn</a>
 &nbsp;·&nbsp;
 <a href="https://riteshsab.substack.com/">Substack</a>
 &nbsp;·&nbsp;

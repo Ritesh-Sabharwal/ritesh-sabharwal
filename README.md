@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="Ritesh Sabharwal" />
+<img src="./banner.gif" width="100%" alt="Ritesh Sabharwal" />
 
 <h1>Ritesh Sabharwal</h1>
 

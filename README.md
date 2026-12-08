@@ -4,7 +4,7 @@
 <tr>
 <td valign="middle" width="72%">
 
-# Ritesh Sabharwal
+# Ritesh
 
 ### CSE (AI & ML) · Developer · Curious Mind
 
@@ -21,13 +21,6 @@ Building things. Understanding systems. Learning by doing.
 <a href="mailto:riteshsabharwal8@gmail.com">Contact ↗</a>
 &nbsp;·&nbsp;
 <a href="./resumeritesh.pdf">Resume ↗</a>
-
-</td>
-<td align="center" valign="middle" width="28%">
-
-<img src="https://github.com/Ritesh-Sabharwal.png" width="145" alt="Ritesh Sabharwal" />
-
-</td>
 </tr>
 </table>
 

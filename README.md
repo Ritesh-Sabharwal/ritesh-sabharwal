@@ -37,11 +37,11 @@ Building things. Understanding systems. Learning by doing.
 
 ## About
 
-I'm Ritesh, an undergraduate Computer Science student specializing in AI & ML at Chaudhary Devi Lal University. I like knowing *why* something works, not just how to make it work.
+I'm Ritesh, a Computer Science student specializing in AI & ML at Chaudhary Devi Lal University. I like knowing *why* something works, not just how to make it work.
 
 Currently exploring programming, databases, web development and the foundations of AI.
 
-Outside development, I'm an Executive Member of the Techno Club, an NSS volunteer, and I write about ambition, human behaviour, procrastination and everyday thoughts on **[Between Thoughts](https://riteshsab.substack.com/)**.
+Outside development, I'm an Executive Member of the department club, an NSS volunteer, and I write about ambition, human behaviour, procrastination and everyday thoughts on **[Between Thoughts](https://riteshsab.substack.com/)**.
 
 ---
 

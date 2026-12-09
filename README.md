@@ -21,7 +21,6 @@ Building things. Understanding systems. Learning by doing.
 <a href="mailto:riteshsabharwal8@gmail.com">Contact ↗</a>
 &nbsp;·&nbsp;
 <a href="./resumeritesh.pdf">Resume ↗</a>
-</tr>
 &nbsp;·&nbsp;
 <a href="https://iamritesh.netlify.app/">Portfolio ↗</a>
 </tr>

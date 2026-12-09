@@ -22,6 +22,9 @@ Building things. Understanding systems. Learning by doing.
 &nbsp;·&nbsp;
 <a href="./resumeritesh.pdf">Resume ↗</a>
 </tr>
+&nbsp;·&nbsp;
+<a href="https://iamritesh.netlify.app/">Portfolio ↗</a>
+</tr>
 </table>
 
 </div>
@@ -117,7 +120,8 @@ A mental wellness companion web app with an AI companion, daily journaling, lett
 <sub>Still learning. Still building. Always questioning.</sub>
 
 <br><br>
-
+<a href="https://iamritesh.netlify.app/">Portfolio</a>
+&nbsp;·&nbsp;
 <a href="https://github.com/Ritesh-Sabharwal">GitHub</a>
 &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ritesh-sabharwal">LinkedIn</a>
